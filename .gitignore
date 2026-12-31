@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+*.bak
+*.tmp
+*.nuevo
+*.mp3
+
+# Estado y ajustes personales que se crean al usar la aplicación
+/app/*.txt
+/app/apariencia.json
+/app/goofy.json
+/app/sticks.json
+/app/personalizado.json
+/app/modo_original
+/app/efectos_apagados
+/app/dormilon_apagado
+/app/grito_apagado
+/app/probar_*
+/app/sonidos/
+/app/.*
