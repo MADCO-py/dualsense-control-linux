@@ -1,0 +1,97 @@
+[
+  {
+    "id": "mira_sniper",
+    "nombre": "Mira de francotirador (latido fuerte)",
+    "descripcion": "Gatillo tenso y un corazón fuerte que se acelera mientras apuntas.",
+    "l2": {
+      "tipo": "corazon",
+      "umbral": 40,
+      "tension": 4,
+      "fuerza": 230,
+      "pulso_gatillo": 4,
+      "ppm_inicial": 80,
+      "ppm_maximo": 125,
+      "tiempo_acelera": 5.0,
+      "tiempo_entrada": 1.0
+    }
+  },
+  {
+    "id": "mira_caza",
+    "nombre": "Mira de caza (latido suave)",
+    "descripcion": "Mira suave y latido constante que entra poco a poco hasta fuerza media.",
+    "l2": {
+      "tipo": "corazon",
+      "umbral": 40,
+      "tension": 2,
+      "fuerza": 120,
+      "pulso_gatillo": 2,
+      "ppm_inicial": 72,
+      "ppm_maximo": 72,
+      "tiempo_entrada": 3.0
+    }
+  },
+  {
+    "id": "pulsos_l2",
+    "nombre": "Pulsaciones duras",
+    "descripcion": "Golpes secos y rítmicos en el gatillo mientras apuntas.",
+    "l2": {
+      "tipo": "pulsos",
+      "umbral": 40,
+      "periodo": 0.35,
+      "golpe": 0.08,
+      "fuerza": 200,
+      "base": 3
+    }
+  },
+  {
+    "id": "mira_empuja",
+    "nombre": "Mira que empuja",
+    "descripcion": "Como en Rivals: la presión va subiendo y te empuja el dedo hacia fuera.",
+    "l2": {
+      "tipo": "mira",
+      "umbral": 40,
+      "inicial": 3,
+      "maxima": 8,
+      "tiempo": 3.0
+    }
+  },
+  {
+    "id": "freno",
+    "nombre": "Freno",
+    "descripcion": "Muy duro al empezar a pisarlo y luego cede y se vuelve suave.",
+    "l2": {
+      "tipo": "freno_por_tramos",
+      "zonas": [
+        8,
+        8,
+        7,
+        5,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "id": "freno_abs",
+    "nombre": "Freno con ABS",
+    "descripcion": "Tope duro a mitad de recorrido; a fondo, tiembla como el ABS.",
+    "l2": {
+      "tipo": "freno",
+      "posicion": 4,
+      "fuerza": 7,
+      "abs": true
+    }
+  },
+  {
+    "id": "libre_l2",
+    "nombre": "Libre",
+    "descripcion": "L2 sin resistencia ni efectos.",
+    "l2": {
+      "tipo": "libre"
+    }
+  }
+]

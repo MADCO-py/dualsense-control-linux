@@ -1,0 +1,214 @@
+[
+  {
+    "id": "francotirador",
+    "nombre": "Disparo de francotirador",
+    "descripcion": "Gatillo durísimo que rompe de golpe, te devuelve el cuentazo al dedo y vibra al máximo en muy poco tiempo. Un tiro por pulsación.",
+    "r2": {
+      "tipo": "disparo",
+      "umbral": 70,
+      "rafaga": false,
+      "fuerza": 255,
+      "inicio_gatillo": 2,
+      "fin_gatillo": 3,
+      "dureza": 8,
+      "duracion_golpe": 0.08,
+      "duracion_eco": 0.05,
+      "patada_hz": 25,
+      "fuerza_eco": 255,
+      "fuerza_eco_der": 255,
+      "amplitud_eco": 8,
+      "umbral_soltar": 30,
+      "empuje": true
+    }
+  },
+  {
+    "id": "ametralladora",
+    "nombre": "Disparo de ametralladora",
+    "descripcion": "Toque corto: un disparo. Si lo mantienes: ráfaga continua con el gatillo traqueteando.",
+    "r2": {
+      "tipo": "disparo",
+      "umbral": 60,
+      "rafaga": true,
+      "espera_rafaga": 0.35,
+      "cadencia": 11,
+      "fuerza": 255
+    }
+  },
+  {
+    "id": "pistola",
+    "nombre": "Pistola",
+    "descripcion": "Gatillo ligero y un disparo seco y rápido por pulsación. Ideal para disparar muy seguido.",
+    "r2": {
+      "tipo": "disparo",
+      "umbral": 50,
+      "umbral_soltar": 25,
+      "rafaga": false,
+      "fuerza": 210,
+      "inicio_gatillo": 2,
+      "fin_gatillo": 3,
+      "dureza": 4,
+      "duracion_golpe": 0.05,
+      "duracion_eco": 0.03,
+      "patada_hz": 60,
+      "fuerza_eco": 120,
+      "fuerza_eco_der": 0,
+      "amplitud_eco": 5
+    }
+  },
+  {
+    "id": "escopeta",
+    "nombre": "Escopeta",
+    "descripcion": "Gatillo muy largo y duro, un estallido enorme con empujón al dedo y, al soltar, el clac-clac de recargar la corredera.",
+    "r2": {
+      "tipo": "disparo",
+      "umbral": 110,
+      "umbral_soltar": 30,
+      "rafaga": false,
+      "fuerza": 255,
+      "inicio_gatillo": 3,
+      "fin_gatillo": 6,
+      "dureza": 8,
+      "empuje": true,
+      "duracion_golpe": 0.16,
+      "duracion_eco": 0.2,
+      "patada_hz": 18,
+      "fuerza_eco": 200,
+      "fuerza_eco_der": 120,
+      "amplitud_eco": 8,
+      "al_soltar": [
+        [
+          0.05,
+          0.04,
+          0,
+          230
+        ],
+        [
+          0.25,
+          0.05,
+          220,
+          150
+        ]
+      ]
+    }
+  },
+  {
+    "id": "rafaga3",
+    "nombre": "Rifle de ráfaga (3 tiros)",
+    "descripcion": "Cada pulsación dispara exactamente 3 tiros muy seguidos: pa-pa-pa.",
+    "r2": {
+      "tipo": "disparo",
+      "umbral": 60,
+      "umbral_soltar": 30,
+      "rafaga": true,
+      "max_tiros_rafaga": 2,
+      "espera_rafaga": 0.09,
+      "cadencia": 12,
+      "fuerza": 255,
+      "inicio_gatillo": 2,
+      "fin_gatillo": 3,
+      "dureza": 6,
+      "duracion_golpe": 0.05,
+      "duracion_eco": 0.03,
+      "patada_hz": 40,
+      "fuerza_eco": 120,
+      "fuerza_eco_der": 0,
+      "amplitud_eco": 4
+    }
+  },
+  {
+    "id": "arco",
+    "nombre": "Arco",
+    "descripcion": "Al apretar R2 tensas la cuerda: el gatillo se endurece y cruje. Al soltarlo, la flecha sale con un chasquido fuerte (más fuerte cuanto más tensaste).",
+    "r2": {
+      "tipo": "arco",
+      "umbral": 40,
+      "umbral_soltar": 25,
+      "tiempo_tension": 1.2
+    }
+  },
+  {
+    "id": "carga",
+    "nombre": "Rifle de carga (láser)",
+    "descripcion": "Mantén R2 para cargar: el gatillo zumba cada vez más rápido y fuerte. Al soltar, descarga un disparo tan potente como la carga acumulada.",
+    "r2": {
+      "tipo": "carga",
+      "umbral": 40,
+      "umbral_soltar": 25,
+      "tiempo_carga": 1.5
+    }
+  },
+  {
+    "id": "torreta",
+    "nombre": "Torreta",
+    "descripcion": "Arma pesada montada: gatillo duro y disparos lentos y brutales sin parar mientras lo mantienes.",
+    "r2": {
+      "tipo": "disparo",
+      "umbral": 60,
+      "umbral_soltar": 30,
+      "rafaga": true,
+      "espera_rafaga": 0.12,
+      "cadencia": 5,
+      "fuerza": 255,
+      "inicio_gatillo": 2,
+      "fin_gatillo": 4,
+      "dureza": 8,
+      "duracion_golpe": 0.1,
+      "duracion_eco": 0.06,
+      "patada_hz": 15,
+      "fuerza_eco": 220,
+      "fuerza_eco_der": 160,
+      "amplitud_eco": 8
+    }
+  },
+  {
+    "id": "corazon_r2",
+    "nombre": "Latidos de corazón",
+    "descripcion": "Mientras aprietas R2 sientes un latido (pum-pum) que empieza suave y se acelera.",
+    "r2": {
+      "tipo": "corazon",
+      "umbral": 40,
+      "tension": 2,
+      "fuerza": 160,
+      "pulso_gatillo": 3,
+      "ppm_inicial": 70,
+      "ppm_maximo": 110,
+      "tiempo_acelera": 6.0,
+      "tiempo_entrada": 2.0
+    }
+  },
+  {
+    "id": "pulsos_r2",
+    "nombre": "Pulsaciones duras",
+    "descripcion": "Golpes secos y rítmicos en el gatillo mientras lo aprietas.",
+    "r2": {
+      "tipo": "pulsos",
+      "umbral": 40,
+      "periodo": 0.3,
+      "golpe": 0.07,
+      "fuerza": 210,
+      "base": 2
+    }
+  },
+  {
+    "id": "acelerador",
+    "nombre": "Acelerador",
+    "descripcion": "Suave al principio; si mantienes acelerando, empuja el dedo cada vez más. El motor ronronea.",
+    "r2": {
+      "tipo": "acelerador",
+      "umbral": 30,
+      "inicial": 1,
+      "espera": 3.0,
+      "subida": 4.0,
+      "maxima": 8,
+      "motor": 60
+    }
+  },
+  {
+    "id": "libre_r2",
+    "nombre": "Libre",
+    "descripcion": "R2 sin resistencia ni efectos.",
+    "r2": {
+      "tipo": "libre"
+    }
+  }
+]

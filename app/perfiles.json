@@ -1,0 +1,322 @@
+[
+  {
+    "id": "normal",
+    "nombre": "Normal",
+    "descripcion": "Sin efectos: gatillos libres y sin vibraciones extra.",
+    "color": [
+      0,
+      100,
+      255
+    ],
+    "r2": {
+      "tipo": "libre"
+    },
+    "l2": {
+      "tipo": "libre"
+    }
+  },
+  {
+    "id": "rivals",
+    "nombre": "Roblox · Rivals",
+    "descripcion": "R2 con dos modos: en la primera mitad está duro y suelta UN disparo de francotirador; pasada la mitad, ráfaga de disparos que te regresa el dedo con fuerza y vibra mucho. L2: la mira te empuja hacia fuera. □: recarga tuc.. tuc.. tuc-tuc.",
+    "color": [
+      255,
+      50,
+      0
+    ],
+    "r2": {
+      "tipo": "sniper_rafaga",
+      "umbral_sniper": 45,
+      "umbral_soltar": 20,
+      "mitad": 128,
+      "zonas": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "golpe_sniper": 0.08,
+      "eco_sniper": 0.07,
+      "cadencia": 12,
+      "fuerza_rafaga": 255,
+      "fuerza_entre": 120
+    },
+    "l2": {
+      "tipo": "mira",
+      "umbral": 40,
+      "inicial": 3,
+      "maxima": 8,
+      "tiempo": 3.0
+    },
+    "recarga": {
+      "boton": "cuadrado",
+      "golpes": [
+        [
+          0.0,
+          0.045,
+          210,
+          210
+        ],
+        [
+          0.35,
+          0.045,
+          210,
+          210
+        ],
+        [
+          0.7,
+          0.045,
+          230,
+          230
+        ],
+        [
+          0.82,
+          0.045,
+          255,
+          255
+        ]
+      ]
+    }
+  },
+  {
+    "id": "disparo1a1",
+    "nombre": "Roblox · Disparo 1 a 1",
+    "descripcion": "R2: gatillo muy duro que rompe de golpe y UN solo disparo con súper vibración (sin ráfaga). L2: libre, sin presión. □: recarga tuc.. tuc.. tuc-tuc.",
+    "color": [
+      255,
+      255,
+      255
+    ],
+    "r2": {
+      "tipo": "disparo",
+      "umbral": 70,
+      "rafaga": false,
+      "fuerza": 255,
+      "inicio_gatillo": 2,
+      "fin_gatillo": 3,
+      "dureza": 8,
+      "duracion_golpe": 0.08,
+      "duracion_eco": 0.05,
+      "patada_hz": 25,
+      "fuerza_eco": 255,
+      "fuerza_eco_der": 255,
+      "amplitud_eco": 8,
+      "umbral_soltar": 30,
+      "empuje": true
+    },
+    "l2": {
+      "tipo": "libre"
+    },
+    "recarga": {
+      "boton": "cuadrado",
+      "golpes": [
+        [
+          0.0,
+          0.045,
+          210,
+          210
+        ],
+        [
+          0.35,
+          0.045,
+          210,
+          210
+        ],
+        [
+          0.7,
+          0.045,
+          230,
+          230
+        ],
+        [
+          0.82,
+          0.045,
+          255,
+          255
+        ]
+      ]
+    }
+  },
+  {
+    "id": "caza",
+    "nombre": "Modo caza (sniper)",
+    "descripcion": "L2 apuntar: mira suave y un latido de corazón constante (pum-pum) que empieza flojito y va subiendo poco a poco hasta una fuerza media; la luz verde late con él. R2 disparar: duro desde el principio, rompe a la mitad con un disparo de sniper súper fuerte y fogonazo blanco y verde.",
+    "color": [
+      0,
+      255,
+      60
+    ],
+    "luces_caza": true,
+    "r2": {
+      "tipo": "disparo",
+      "umbral": 120,
+      "umbral_soltar": 40,
+      "rafaga": false,
+      "fuerza": 255,
+      "inicio_gatillo": 1,
+      "fin_gatillo": 5,
+      "dureza": 7,
+      "duracion_golpe": 0.12,
+      "duracion_eco": 0.14,
+      "patada_hz": 22,
+      "fuerza_eco": 255,
+      "fuerza_eco_der": 200,
+      "amplitud_eco": 8,
+      "empuje": true
+    },
+    "l2": {
+      "tipo": "corazon",
+      "umbral": 40,
+      "tension": 2,
+      "fuerza": 120,
+      "pulso_gatillo": 2,
+      "ppm_inicial": 72,
+      "ppm_maximo": 72,
+      "tiempo_acelera": 6.0,
+      "tiempo_entrada": 3.0
+    }
+  },
+  {
+    "id": "evade",
+    "nombre": "Roblox · Evade",
+    "descripcion": "R2: deslizarte (golpe al tocar el suelo y roce que se apaga). X: salto (impulso al despegar y golpe al aterrizar). Stick izquierdo hacia delante: pasos, más rápidos cuanto más lo empujas.",
+    "color": [
+      170,
+      0,
+      255
+    ],
+    "r2": {
+      "tipo": "libre"
+    },
+    "l2": {
+      "tipo": "libre"
+    },
+    "deslizar": {
+      "boton": "r2",
+      "umbral": 60,
+      "duracion": 0.7,
+      "fuerza": 230
+    },
+    "pasos": {
+      "fuerza": 100,
+      "caminar": 0.42,
+      "correr": 0.22,
+      "umbral": 0.25,
+      "solo_adelante": true,
+      "duracion_paso": 0.06
+    },
+    "salto": {
+      "boton": "x",
+      "despegue": 110,
+      "aterrizaje": 0.55,
+      "fuerza": 230
+    }
+  },
+  {
+    "id": "taxi",
+    "nombre": "Roblox · Taxi Boss",
+    "descripcion": "R2 acelerador: suave al principio; tras 5 s acelerando empieza a empujarte el dedo cada vez más. L2 freno: muy duro al empezar a pisarlo y luego cede y se vuelve suave (sin temblor). ← / →: pide vías (tic-tac en ese lado y luz ámbar parpadeando; pulsa otra vez para apagarla). Volante: inclina el mando a la derecha o a la izquierda para girar (el stick sigue funcionando).",
+    "color": [
+      255,
+      200,
+      0
+    ],
+    "r2": {
+      "tipo": "acelerador",
+      "umbral": 30,
+      "inicial": 1,
+      "espera": 5.0,
+      "subida": 4.0,
+      "maxima": 8,
+      "motor": 45
+    },
+    "l2": {
+      "tipo": "freno_por_tramos",
+      "zonas": [
+        8,
+        8,
+        7,
+        5,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "direccionales": {
+      "periodo": 0.8,
+      "fuerza": 80,
+      "color": [
+        255,
+        120,
+        0
+      ]
+    },
+    "volante": {
+      "angulo_max": 30,
+      "zona_muerta": 4,
+      "invertir": false
+    }
+  },
+  {
+    "id": "carreras",
+    "nombre": "Carreras",
+    "descripcion": "R2 acelerador: súper suave al inicio y se pone más duro mientras más aprietas. La vibración va de nada (apenas lo tocas) a la más fuerte (a fondo); si lo mantienes fuerte 2 segundos, baja a una suave. A fondo te regresa el dedo 2 veces y luego queda libre. L2 freno: duro en la primera mitad y luego súper suave.",
+    "color": [
+      0,
+      220,
+      90
+    ],
+    "r2": {
+      "tipo": "acelerador",
+      "zonas": [
+        0,
+        1,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "motor_min": 0,
+      "motor_max": 255,
+      "curva": 1.0,
+      "fondo": 245,
+      "ambos": true,
+      "regresos_fondo": 2,
+      "golpe_regreso": 0.08,
+      "pausa_regreso": 0.1,
+      "rearmar": 150,
+      "bajar_tras": 2.0,
+      "bajada": 1.0,
+      "nivel_suave": 0.2,
+      "umbral_fuerte": 200
+    },
+    "l2": {
+      "tipo": "freno_por_tramos",
+      "zonas": [
+        8,
+        8,
+        8,
+        7,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  }
+]
