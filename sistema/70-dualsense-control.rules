@@ -1,0 +1,13 @@
+# DualSense Control: acceso al mando para la persona con la sesión local activa.
+# El número del archivo debe ser menor que 73 para que "uaccess" tenga efecto.
+
+# Mando (vibración, gatillos y luces), por cable o Bluetooth: DualSense y DualSense Edge
+KERNEL=="hidraw*", KERNELS=="*054C:0CE6*", MODE="0660", TAG+="uaccess"
+KERNEL=="hidraw*", KERNELS=="*054C:0DF2*", MODE="0660", TAG+="uaccess"
+
+# Botones, sensor de movimiento y panel táctil de esos mandos
+SUBSYSTEM=="input", KERNEL=="event*", ATTRS{id/vendor}=="054c", ATTRS{id/product}=="0ce6", MODE="0660", TAG+="uaccess"
+SUBSYSTEM=="input", KERNEL=="event*", ATTRS{id/vendor}=="054c", ATTRS{id/product}=="0df2", MODE="0660", TAG+="uaccess"
+
+# Mando virtual (solo se usa si se desactiva el modo original)
+KERNEL=="uinput", SUBSYSTEM=="misc", MODE="0660", TAG+="uaccess", OPTIONS+="static_node=uinput"

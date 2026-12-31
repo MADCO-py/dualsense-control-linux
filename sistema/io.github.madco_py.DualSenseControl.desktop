@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=MADCO DualSense
+Comment=Perfiles, gatillos, vibración y luces del mando DualSense
+Comment[en]=Profiles, triggers, vibration and lights for the DualSense controller
+Exec=/usr/bin/python3 "@DIR@/dualsense_app.py"
+Icon=dualsense-control
+Terminal=false
+Categories=Settings;HardwareSettings;
+Keywords=mando;gamepad;controller;gatillos;vibración;
