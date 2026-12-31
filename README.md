@@ -1,6 +1,6 @@
 # MADCO DualSense: control del DualSense para Linux
 
-**English summary.** MADCO DualSense is an unofficial Linux app for the DualSense controller. A background service adds adaptive trigger effects, vibration and light bar effects based on the profile you choose, and a GTK 4 window lets you change profiles and settings. It works over USB and Bluetooth, installs in your home folder, and asks before using `sudo`. The interface is in Spanish. To install it, run `./instalar.sh`; to remove it, run `./desinstalar.sh`. Some light effects flash quickly: read the [photosensitivity warning](#aviso-de-fotosensibilidad) first. This project is not affiliated with or endorsed by Sony Interactive Entertainment or Tesla.
+**English summary.** MADCO DualSense is an unofficial Linux app for the DualSense controller. A background service adds adaptive trigger effects, vibration and light bar effects based on the profile you choose, and a GTK 4 window lets you change profiles and settings. It works over USB and Bluetooth, installs in your home folder, and asks before using `sudo`. The interface is in Spanish. To install it, run `bash instalar.sh`; to remove it, run `bash desinstalar.sh`. Some light effects flash quickly: read the [photosensitivity warning](#aviso-de-fotosensibilidad) first. This project is not affiliated with or endorsed by Sony Interactive Entertainment or Tesla.
 
 ---
 
@@ -43,7 +43,7 @@ sudo apt install python3-gi python3-cairo gir1.2-gtk-4.0 gir1.2-adw-1 pipewire-b
 Descarga el repositorio, abre una terminal en su carpeta y ejecuta:
 
 ```bash
-./instalar.sh
+bash instalar.sh
 ```
 
 No lo ejecutes con `sudo`. El programa se copia a `~/.local/share/dualsense-control`. El instalador pregunta antes de los dos pasos que necesitan permisos de administrador: instalar los paquetes que falten y copiar las reglas udev. Después de instalar las reglas, desconecta y vuelve a conectar el mando.
@@ -52,12 +52,12 @@ Si encuentra el servicio `dualsense-efectos`, de una versión anterior, se detie
 
 ## Actualización
 
-Descarga la versión nueva y vuelve a ejecutar `./instalar.sh`. Tus ajustes se conservan. Si habías modificado un archivo incluido, como `perfiles.json`, se mantiene tu versión y la nueva se guarda al lado con la extensión `.nuevo`.
+Descarga la versión nueva y vuelve a ejecutar `bash instalar.sh`. Tus ajustes se conservan. Si habías modificado un archivo incluido, como `perfiles.json`, se mantiene tu versión y la nueva se guarda al lado con la extensión `.nuevo`.
 
 ## Desinstalación
 
 ```bash
-./desinstalar.sh
+bash desinstalar.sh
 ```
 
 Elimina el programa, el servicio, la entrada del menú y el icono. Pregunta antes de borrar tus ajustes y de quitar las reglas udev. No desinstala paquetes del sistema.
@@ -136,7 +136,7 @@ journalctl --user -u dualsense-control -n 50
 
 | Síntoma | Qué hacer |
 | --- | --- |
-| «Sin permiso para abrir /dev/…» | Ejecuta de nuevo `./instalar.sh`, acepta las reglas udev y reconecta el mando |
+| «Sin permiso para abrir /dev/…» | Ejecuta de nuevo `bash instalar.sh`, acepta las reglas udev y reconecta el mando |
 | «No existe /dev/uinput» | Ejecuta `sudo modprobe uinput` o vuelve al modo original |
 | «Esperando al mando...» | Comprueba que el mando está encendido y emparejado, o prueba con otro cable USB que transmita datos |
 | No hay efectos | Comprueba que los efectos están activados en la ventana y que el perfil no es «Normal» |
